@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "indextune"
+version = "0.1.0"
+description = "Self-tune a semantic retrieval index to your data: search (embedder x dimensionality x LSH bits/tables x metric) for the config that retrieves best on HELD-OUT queries within a candidate-cost budget. The self-tuning layer for a semantic linker and any lexical/vector retrieval — with default + random-config controls so 'tuning helps' is measured, not assumed. numpy."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["retrieval", "semantic-search", "lsh", "nearest-neighbor", "embeddings",
+            "automl", "hyperparameter-tuning", "rag", "vector-search", "numpy"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["numpy>=1.21"]
+
+[project.scripts]
+indextune = "indextune.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["indextune"]

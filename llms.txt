@@ -1,0 +1,15 @@
+# indextune
+
+> Deterministic retrieval index auto-tuner over embedders, dimensionality reducers, and LSH parameters scored on held-out queries under candidate-cost budgets.
+
+## Core Files
+
+- [README.md](https://github.com/Amarel-Taylor-Scott/indextune/blob/main/README.md): Held-out tuning methodology, benchmark controls, API, and limitations.
+- [SKILL.md](https://github.com/Amarel-Taylor-Scott/indextune/blob/main/SKILL.md): Agent skill instructions including 70% default usable analog confidence calibration.
+- [ATTRIBUTION_AND_PRIOR_ART.md](https://github.com/Amarel-Taylor-Scott/indextune/blob/main/ATTRIBUTION_AND_PRIOR_ART.md): Academic references (feature hashing, truncated SVD/LSA, Johnson-Lindenstrauss, Charikar SimHash LSH).
+
+## Multi-Silo Org Brain Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Org Brain workspace generator, 0-100 analog contention engine, and MCP server.
+- [in-memory-vector-index](https://github.com/Amarel-Taylor-Scott/in-memory-vector-index): Pure-Python cosine brute-force and multi-probe LSH index.
+- [Teleion Labs](https://teleionlabs.com/): Free hosted remote MCP Org Brain and [Analog Context Grader](https://app.teleionlabs.com/grader).

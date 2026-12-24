@@ -1,0 +1,18 @@
+{"from": "github:Amarel-Taylor-Scott/indextune", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/indextune/README.md#guarantees-each-mapped-to-a-test", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/README.md#how-it-works", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/README.md#limitations", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/README.md#modes", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/README.md#what-it-does---measured", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/README.md#why", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/SKILL.md", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/indextune", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/indextune/__init__.py", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/indextune/__main__.py", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/indextune/cli.py", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/indextune/embed.py", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/indextune/index.py", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/indextune/reduce.py", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/indextune/tune.py", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/indextune/tests", "to": "github:Amarel-Taylor-Scott/indextune", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
